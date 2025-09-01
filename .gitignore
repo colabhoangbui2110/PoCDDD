@@ -1,0 +1,166 @@
+# ===================================
+# Node.js Dependencies
+# ===================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===================================
+# Package Manager Files
+# ===================================
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+yarn.lock
+package-lock.json
+
+# ===================================
+# Build Outputs
+# ===================================
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+.vite/
+*.tsbuildinfo
+
+# ===================================
+# TypeScript
+# ===================================
+*.tsbuildinfo
+.tscache/
+
+# ===================================
+# Environment Variables & Secrets
+# ===================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+.envrc
+
+# ===================================
+# Database & Migration Files
+# ===================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+migrations/backup/
+*.sql.backup
+
+# ===================================
+# Logs
+# ===================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===================================
+# Testing
+# ===================================
+coverage/
+*.lcov
+.nyc_output/
+junit.xml
+test-results/
+playwright-report/
+test-results.xml
+
+# ===================================
+# IDE & Editor Files
+# ===================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
+
+# ===================================
+# OS Generated Files
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ===================================
+# Runtime & Cache
+# ===================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# ===================================
+# Temporary Files
+# ===================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# ===================================
+# DDD & Domain Specific
+# ===================================
+# Domain event store backups
+event-store-backup/
+# Generated domain documentation
+docs/generated/
+# Domain model diagrams cache
+*.puml.cache
+
+# ===================================
+# Deployment & Production
+# ===================================
+.vercel
+.netlify
+.serverless/
+.fusebox/
+
+# ===================================
+# Miscellaneous
+# ===================================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode-test
+.history/
+.ionide/
